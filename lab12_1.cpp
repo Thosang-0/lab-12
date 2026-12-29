@@ -2,7 +2,7 @@
 #include <ctime>
 using namespace std;
 
-long long fibonacci(int x);
+long long fibonacci(int);
 
 int main(){
     clock_t start = clock();
